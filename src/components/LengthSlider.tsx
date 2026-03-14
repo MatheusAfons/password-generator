@@ -7,7 +7,7 @@ export default function LengthSlider({ value, onChange }: Props) {
   return (
     <div>
       <div className="flex justify-between items-baseline mb-2">
-        <span className="text-sm text-gray-300">comprimento</span>
+        <span className="text-sm text-gray-300">Comprimento</span>
         <span className="font-mono text-xl font-medium text-white">{value}</span>
       </div>
       <input

@@ -40,21 +40,21 @@ export default function App() {
           />
 
           <ToggleOption
-            label="letras maiúsculas"
+            label="Letras maiúsculas"
             sub="A B C … Z"
             state={options.includeUpper}
             onToggle={toggleUpper}
           />
 
           <ToggleOption
-            label="números"
+            label="Números"
             sub="0 1 2 … 9"
             state={options.includeNumbers}
             onToggle={toggleNumbers}
           />
 
           <ToggleOption
-            label="símbolos"
+            label="Símbolos"
             sub="! @ # $ % & * ?"
             state={options.includeSymbols}
             onToggle={toggleSymbols}
@@ -65,7 +65,7 @@ export default function App() {
           onClick={generate}
           className="w-full py-3 rounded-xl border border-gray-600 text-sm font-medium text-gray-200 hover:bg-gray-800 transition-colors"
         >
-          gerar nova senha
+          Gerar nova senha
         </button>
 
       </div>
